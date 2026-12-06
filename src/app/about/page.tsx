@@ -35,7 +35,7 @@ export default function About() {
 				</p>
 
 				<a
-					href="/CV-Brian farnier Animateur 2026.pdf"
+					href="/CV Animateur Decembre 2027.pdf"
 					download
 					className="inline-block mt-8 px-6 py-3 bg-orange-300 text-[#061423] font-bold rounded-lg hover:bg-white transition"
 				>
@@ -94,14 +94,11 @@ export default function About() {
 				</div>
 
 				<p className="text-foreground text-lg md:text-xl leading-relaxed mb-4">
-					À l’été 2026, j’ai eu l’opportunité de vivre ma première
-					saison en tant qu’animateur au camping Le Camarguais. Cette
-					première expérience m’a permis de découvrir concrètement le
-					métier et de mettre à profit mon énergie, mon sens du
-					contact et mon expérience de speaker et de danseur. Les
-					retours très positifs de cette saison ont confirmé mon envie
-					de poursuivre dans l’animation et de continuer à évoluer
-					dans ce milieu.
+					Je poursuis aujourd’hui cette aventure avec une saison
+					d’hiver à La Norma, en tant qu’animateur polyvalent. Cette
+					nouvelle expérience me permet de découvrir un autre
+					environnement de travail, de développer mes compétences et
+					de continuer à enrichir mon expérience dans l’animation.
 				</p>
 
 				<p className="text-foreground text-lg md:text-xl leading-relaxed ">
@@ -159,19 +156,19 @@ export default function About() {
 				</h2>
 
 				<p className="text-foreground text-lg md:text-xl leading-relaxed mb-4">
-					Après une première saison d’été en tant qu’animateur, je
-					souhaite aujourd’hui continuer à évoluer dans ce métier,
-					développer mes compétences et enrichir mon expérience auprès
-					de différents publics et dans de nouveaux environnements.
+					Après mes expériences en camping et ma saison d’hiver
+					actuellement en cours à La Norma, je souhaite continuer à
+					évoluer dans le métier de l’animation, développer mes
+					compétences et enrichir mon expérience auprès de différents
+					publics.
 				</p>
 
 				<p className="text-foreground text-lg md:text-xl leading-relaxed">
-					Je souhaite aujourd’hui réaliser une saison d’hiver afin de
-					découvrir un nouvel environnement et d’enrichir mon
-					expérience dans l’animation. Après une première expérience
-					réussie en saison, j’ai envie de relever ce nouveau défi, de
-					m’adapter à un autre cadre de travail et de continuer à
-					développer mes compétences en tant qu’animateur polyvalent.
+					Mon prochain objectif est de poursuivre cette aventure avec
+					une nouvelle saison d’été. J’aimerais retrouver l’ambiance
+					des campings, participer à la vie du village vacances,
+					proposer des activités variées et continuer à créer de bons
+					moments avec les vacanciers.
 				</p>
 			</motion.section>
 
@@ -205,6 +202,15 @@ export default function About() {
 
 						<div className="relative border-l-2 border-orange-300/30 pl-8 space-y-10">
 							{[
+								{
+									period: "Décembre 2026 – Avril 2027",
+									title: "Animateur polyvalent",
+									company: "Station La Norma",
+									points: [
+										"Encadrement et animation d’activités sportives et créatives pour enfants et adultes",
+										"Organisation et animation de soirées à thème",
+									],
+								},
 								{
 									period: "Juin 2026 – Août 2026",
 									title: "Animateur polyvalent",

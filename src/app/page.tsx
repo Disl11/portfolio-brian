@@ -58,21 +58,22 @@ export default function Home() {
 						À PROPOS
 					</h2>
 					<p className="text-foreground text-lg md:text-xl leading-relaxed mb-4">
-						Après 12 ans comme tailleur de pierre, j’ai choisi à
-						l’été 2026 de changer de voie pour me lancer dans
-						l’animation. Ma première expérience en camping m’a
-						permis de découvrir un nouvel univers, de confirmer mon
-						envie de transmettre et surtout de créer des moments qui
-						rassemblent et font vivre des émotions.
+						Après 12 ans comme tailleur de pierre, j’ai choisi de
+						changer de voie pour me lancer dans l’animation. Ma
+						première saison d’été 2026 au Camping Le Camarguais m’a
+						permis de découvrir un métier qui me correspond, où le
+						contact humain, le partage et la création de moments
+						conviviaux occupent une place essentielle.
 					</p>
-
 					<p className="text-foreground text-lg md:text-xl leading-relaxed mb-6">
-						Danseur de breakdance et issu de la culture Hip-Hop,
-						j’ai également développé mon expérience de speaker, où
-						j’ai appris à prendre la parole et à créer différentes
-						ambiances. Aujourd’hui animateur polyvalent, je souhaite
-						continuer à apprendre, découvrir de nouveaux univers et
-						relever le défi d’une saison d’hiver.
+						Danseur de breakdance, issu de la culture Hip-Hop et
+						habitué à prendre le micro en tant que speaker, j’aime
+						transmettre mon énergie, créer une ambiance et
+						rassembler les publics. Aujourd’hui, je poursuis cette
+						aventure avec une saison d’hiver à La Norma en tant
+						qu’animateur polyvalent. Mon objectif est de continuer à
+						évoluer dans ce métier et de poursuivre avec une
+						nouvelle saison d’été.
 					</p>
 					<div className="flex items-center gap-25">
 						<Link
